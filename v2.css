@@ -320,3 +320,13 @@ footer.foot .wrap { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-c
 .dj-en { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem 1.4rem; }
 .dj-en h2 { font-family: var(--display); font-weight: 600; font-size: 1.4rem; margin: 0 0 .6rem; }
 .dj-en p { margin: 0; color: var(--ink-soft); }
+
+/* ---------- forsiden 30.12.26: snarveier, fag og «Åpne» på kortene ---------- */
+.snarvei { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.2rem 0 0; }
+.verktoy { padding-top: clamp(1.5rem, 4vw, 2.4rem); }
+.tool { display: flex; flex-direction: column; }
+.tool .fag { font-size: .85rem; font-weight: 600; color: var(--muted); }
+.tool .go { margin-top: auto; padding-top: .8rem; font-weight: 700; color: var(--red); display: inline-flex; align-items: center; gap: .4rem; }
+.tool .go svg { width: 18px; height: 18px; }
+.annet .tool-group { margin-bottom: 0; }
+#kurs { scroll-margin-top: 8.5rem; }
